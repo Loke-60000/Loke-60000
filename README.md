@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="https://gh-card.gadget-lab.net/card.svg" alt="Lokman's profile card: age, top languages, GitHub and Hugging Face stats" width="840">
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://gh-card.gadget-lab.net/card-phone.svg">
+    <img src="https://gh-card.gadget-lab.net/card.svg" alt="Lokman's profile card: age, top languages, GitHub and Hugging Face stats" width="840">
+  </picture>
 </p>
 
 <p align="center">
